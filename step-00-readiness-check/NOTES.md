@@ -20,7 +20,7 @@ Hours: total 1h 30m
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes | |
 | 6. Keeping secrets safe | Yes, on the second try | Claude's explanation of where secrets live |
-| 7. Working with Claude in a Claude project | In progress | |
+| 7. Working with Claude in a Claude project | Almost: I used a plan, approvals and the build-mcp-server skill; I still have to compare Claude's access list with my settings | |
 
 ## Reflection
 
