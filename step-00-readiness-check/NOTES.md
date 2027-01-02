@@ -14,13 +14,13 @@ Hours: total 1h 30m
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | In progress: my commit, tag and push finish it | |
+| 1. Git and GitHub | Yes: my commit and the tag `step-00-done` are on my fork | |
 | 2. The terminal | Yes | Claude's explanation in the project chat |
 | 3. Reading TypeScript | Yes, on the second try | Claude's explanation of schema validation |
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes | |
 | 6. Keeping secrets safe | Yes, on the second try | Claude's explanation of where secrets live |
-| 7. Working with Claude in a Claude project | Almost: I used a plan, approvals and the build-mcp-server skill; I still have to compare Claude's access list with my settings | |
+| 7. Working with Claude in a Claude project | Yes: I used a plan, approvals and the build-mcp-server skill, and asked Claude what it can access | |
 
 ## Reflection
 
