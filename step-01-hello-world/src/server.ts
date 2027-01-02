@@ -10,15 +10,22 @@ export function createServer(): McpServer {
 		{
 			title: "Greet a person",
 			description:
-				"Return a friendly greeting for one person. Use it when the user asks to greet or say hello to someone by name.",
+				"Return a friendly greeting for one person. Use it when the user asks to greet or say hello to someone by name. and use the language parameter to greet in urdu or english. Any other language gives English.",
 			inputSchema: z.object({
 				name: z.string().trim().min(1).max(100).describe("The person's name, for example Usama"),
+				language: z
+					.enum(["english", "urdu"])
+					.default("english")
+					.catch("english")
+					.describe("The language to greet in. Any other language gives English."),
 			}),
 			outputSchema: z.object({ greeting: z.string() }),
 			annotations: { readOnlyHint: true, openWorldHint: false },
 		},
-		async ({ name }) => {
-			const greeting = `Hello, ${name}! Welcome to Stockroom.`;
+		async ({ name, language }) => {
+			const greeting = language === 'urdu'
+				? `ASSALAM O ALAIKUM, ${name}! Stockroom mein khush amdeed.`
+				: `Hello, ${name}! Welcome to Stockroom.`;
 			return {
 				content: [{ type: "text", text: greeting }],
 				structuredContent: { greeting },

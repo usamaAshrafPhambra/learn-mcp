@@ -32,7 +32,8 @@ async function callTool(id: number, name: string, args: object) {
 
 it("gives each of 20 requests at once its own name back", async () => {
 	const names = Array.from({ length: 20 }, (_, i) => `Person-${i}-end`);
-	const replies = await Promise.all(names.map((name, i) => callTool(i, "greet", { name })));
+	const languages = Array.from({ length: 20 }, (_, i) => `Language-${i}`);
+	const replies = await Promise.all(names.map((name, i) => callTool(i, "greet", { name, language: languages[i] })));
 	replies.forEach((reply, i) => {
 		expect(reply.status).toBe(200);
 		expect(reply.body).toContain(`Hello, ${names[i]}!`);
